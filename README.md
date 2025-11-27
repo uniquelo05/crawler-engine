@@ -1,22 +1,10 @@
-# Crawler Engine
+High-performance crawler engine written in Golang.
 
-## 📖 Description
-High-performance web crawler service built with Golang.
+## Structure
+- cmd/crawler-engine: entrypoint
+- internal/: private packages (scheduler, fetcher, parser, storage)
+- configs/: config files
 
-## 🛠 Tech Stack
-- Golang 1.21+
-- PostgreSQL
-- Redis
-
-## 🚀 Quick Start
+## Run
 ```bash
-# Coming soon
-```
-
-## 📁 Structure
-- `cmd/` - Application entrypoints
-- `internal/` - Private application code
-- `configs/` - Configuration files
-
-## 👥 Team
-[Your team info]
+go run cmd/crawler-engine/main.go
